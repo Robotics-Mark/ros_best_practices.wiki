@@ -1,0 +1,36 @@
+ROS path planner : 
+
+Global planner : Anis kuba book is offering good explanation too
+[Writing Global Path Planners Plugins in ROS: A Tutorial]
+(http://wiki.ros.org/navigation/Tutorials/Writing%20A%20Global%20Path%20Planner%20As%20Plugin%20in%20ROS)
+
+https://link.springer.com/chapter/10.1007/978-3-319-26054-9_4
+https://github.com/coins-lab/relaxed_astar
+
+[Tuning guide for ROS path planner](http://kaiyuzheng.me/documents/navguide.pdf)
+
+SMHA*
+
+https://github.com/GT-RAIL/mha_global_planner
+It is based on sbpl planner library that is used till now in research.
+
+local Planner
+Elastic band local planner based on as a plugin move_base 
+https://github.com/burgetf/eband_local_planner
+
+Timed Elastic Band locally optimizes the robot's trajectory with respect to trajectory execution time, separation from obstacles and compliance with kinodynamic constraints at runtime.
+https://github.com/rst-tu-dortmund/teb_local_planner
+
+
+
+Heurestic approaches in mobile robot navigation
+
+http://www.uni-obuda.hu/users/szakala/INES%202016/38_ines2016.pdf
+
+A 2-D/3-DOF seamless global/local mobile robot motion planner package for ROS. Some additional samples and dataset for quickly trying this package will be added soon!
+https://github.com/at-wat/neonavigation
+
+fast interpolated navigation function that can be used to create plans for a mobile base
+http://wiki.ros.org/navfn
+
+
