@@ -1,6 +1,5 @@
 Global planner : Anis kuba book is offering good explanation too
-[Writing Global Path Planners Plugins in ROS: A Tutorial]
-(http://wiki.ros.org/navigation/Tutorials/Writing%20A%20Global%20Path%20Planner%20As%20Plugin%20in%20ROS)
+[Writing Global Path Planners Plugins in ROS: A Tutorial](http://wiki.ros.org/navigation/Tutorials/Writing%20A%20Global%20Path%20Planner%20As%20Plugin%20in%20ROS)
 
 https://link.springer.com/chapter/10.1007/978-3-319-26054-9_4
 https://github.com/coins-lab/relaxed_astar
