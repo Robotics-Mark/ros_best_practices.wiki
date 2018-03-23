@@ -36,4 +36,6 @@ https://github.com/at-wat/neonavigation
 fast interpolated navigation function that can be used to create plans for a mobile base
 http://wiki.ros.org/navfn
 
+# **Trajectory and navigation**
+https://github.com/dornhege/navigation_trajectory_planner
 
