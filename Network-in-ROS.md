@@ -14,3 +14,7 @@ PING cromPIL.local (192.168.16.1) 56(84) bytes of data.
 Network Time Protocol : 
  chrony is important for timing synchronization which is crucial for frame of references.
 
+
+References and resources : 
+http://edu.gaitech.hk/turtlebot/network-config-doc.html
+
