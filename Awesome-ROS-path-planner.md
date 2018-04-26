@@ -24,6 +24,8 @@ https://github.com/burgetf/eband_local_planner
 Timed Elastic Band locally optimizes the robot's trajectory with respect to trajectory execution time, separation from obstacles and compliance with kinodynamic constraints at runtime.
 https://github.com/rst-tu-dortmund/teb_local_planner
 
+lattice planners including pure pursuit
+https://github.com/Robotics-Mark/lattice_navigation_demos
 
 
 Heurestic approaches in mobile robot navigation
