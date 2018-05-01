@@ -9,6 +9,11 @@ https://github.com/coins-lab/relaxed_astar
 
 [Tuning guide for ROS path planner](http://kaiyuzheng.me/documents/navguide.pdf)
 
+
+[SRL_GLOBAL_PLANNER](https://github.com/srl-freiburg/srl_global_planner)
+package provides an implementation of the sampling based motion planners (RRT, RGG, RRT*, Theta*-RRT) as global planner plugin for Move-base
+
+
 #### SMHA*
 
 https://github.com/GT-RAIL/mha_global_planner
