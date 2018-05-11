@@ -7,3 +7,8 @@ feedforawrd trajectory :
 https://github.com/tu-darmstadt-ros-pkg/affw_control
 
 https://github.com/fmauch/catmux
+
+
+Synchronous Dataflow and Visual Programming for Prototyping Robotic Algorithms : 
+https://github.com/cogsys-tuebingen/csapex/wiki
+https://www.youtube.com/watch?v=weFZZrQ1BeE
