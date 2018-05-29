@@ -46,3 +46,5 @@ http://wiki.ros.org/navfn
 # **Trajectory and navigation**
 https://github.com/dornhege/navigation_trajectory_planner
 
+https://github.com/magazino/move_base_flex
+developed by magazino, it is backward compatible with move_base with more flexiable possibilities
