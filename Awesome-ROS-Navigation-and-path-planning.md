@@ -43,6 +43,9 @@ https://github.com/at-wat/neonavigation
 fast interpolated navigation function that can be used to create plans for a mobile base
 http://wiki.ros.org/navfn
 
+A new voxel layer leveraging modern 3D graphics tools to modernize navigation environmental representations
+https://github.com/SteveMacenski/spatio_temporal_voxel_layer
+
 # **Trajectory and navigation**
 https://github.com/dornhege/navigation_trajectory_planner
 
