@@ -1,5 +1,7 @@
 # **Global planner** 
 
+#### tunning the navigation parameters for move base 
+http://kaiyuzheng.me/documents/navguide.pdf
 
 #### Anis kuba book is offering good explanation too
 [Writing Global Path Planners Plugins in ROS: A Tutorial](http://wiki.ros.org/navigation/Tutorials/Writing%20A%20Global%20Path%20Planner%20As%20Plugin%20in%20ROS)
