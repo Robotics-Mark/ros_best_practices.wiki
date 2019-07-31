@@ -14,5 +14,8 @@ https://github.com/splintered-reality/py_trees
 #### State machine for UAV
 https://github.com/bing0037/state_machine
 
+#### c++ FSM
+https://github.com/IntelligentRoboticsLabs/BICA
+
 http://jderobot.org/VisualStates
 generate c++ and python for the created automata.
