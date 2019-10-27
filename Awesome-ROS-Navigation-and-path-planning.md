@@ -53,3 +53,6 @@ https://github.com/dornhege/navigation_trajectory_planner
 
 https://github.com/magazino/move_base_flex
 developed by magazino, it is backward compatible with move_base with more flexiable possibilities
+
+#### LaMa ROS - Alternative Localization and Mapping for ROS
+https://github.com/iris-ua/iris_lama_ros
