@@ -56,3 +56,6 @@ developed by magazino, it is backward compatible with move_base with more flexia
 
 #### LaMa ROS - Alternative Localization and Mapping for ROS
 https://github.com/iris-ua/iris_lama_ros
+
+#### SLAM: 
+https://github.com/SteveMacenski/slam_toolbox
